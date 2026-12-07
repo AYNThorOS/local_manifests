@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- ThorOS: AYN Thor (odin2thor) on top of LineageOS 24.0 -->
+  <remote name="thoros" fetch="https://github.com/AYNThorOS" revision="refs/heads/thoros-24.0" />
+
+  <project path="device/ayn/odin2thor" name="android_device_ayn_odin2thor" remote="thoros" />
+  <project path="device/ayn/qcs8550-common" name="android_device_ayn_qcs8550-common" remote="thoros" />
+  <project path="hardware/ayn" name="android_hardware_ayn" remote="thoros" />
+  <project path="kernel/ayn/qcs8550" name="android_kernel_ayn_qcs8550" remote="thoros" />
+  <project path="kernel/ayn/qcs8550-devicetrees" name="android_kernel_ayn_qcs8550-devicetrees" remote="thoros" />
+  <project path="kernel/ayn/qcs8550-modules" name="android_kernel_ayn_qcs8550-modules" remote="thoros" />
+  <project path="kernel/ayn/common-modules" name="android_kernel_ayn_common-modules" remote="thoros" />
+  <project path="vendor/ayn/odin2thor" name="proprietary_vendor_ayn_odin2thor" remote="thoros" />
+  <project path="vendor/ayn/qcs8550-common" name="proprietary_vendor_ayn_qcs8550-common" remote="thoros" />
+</manifest>

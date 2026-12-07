@@ -3,6 +3,10 @@
   <!-- ThorOS: AYN Thor (odin2thor) on top of LineageOS 24.0 -->
   <remote name="thoros" fetch="https://github.com/AYNThorOS" revision="refs/heads/thoros-24.0" />
 
+  <!-- SystemUI: dual-screen brightness, screens mode, bottom screen tile -->
+  <remove-project name="LineageOS/android_frameworks_base" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="thoros" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+
   <project path="device/ayn/odin2thor" name="android_device_ayn_odin2thor" remote="thoros" />
   <project path="device/ayn/qcs8550-common" name="android_device_ayn_qcs8550-common" remote="thoros" />
   <project path="hardware/ayn" name="android_hardware_ayn" remote="thoros" />

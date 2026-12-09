@@ -16,4 +16,8 @@
   <project path="kernel/ayn/common-modules" name="android_kernel_ayn_common-modules" remote="thoros" />
   <project path="vendor/ayn/odin2thor" name="proprietary_vendor_ayn_odin2thor" remote="thoros" />
   <project path="vendor/ayn/qcs8550-common" name="proprietary_vendor_ayn_qcs8550-common" remote="thoros" />
+
+  <!-- Google apps (MindTheGapps, Android 17), built in by default -->
+  <remote name="mindthegapps" fetch="https://gitlab.com/MindTheGapps" />
+  <project path="vendor/gapps" name="vendor_gapps" remote="mindthegapps" revision="cinnamonbun" clone-depth="1" />
 </manifest>

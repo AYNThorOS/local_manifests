@@ -21,5 +21,11 @@ The build needs a lot of memory: Soong's analysis peaks at about 43 GB, and the
 full-LTO kernel link at about 30 GB. On a 64 GB machine, build the kernel first
 (`m kernel`), then run `m bacon`, and keep other heavy programs closed.
 
+Google apps come from [MindTheGapps](https://gitlab.com/MindTheGapps/vendor_gapps)
+(`cinnamonbun`, Android 17) in `vendor/gapps`, and are built in when that
+directory exists. Its large APKs are stored with Git LFS, so install `git-lfs`
+before syncing. For a build without Google apps, remove the `vendor_gapps`
+project from the manifest and delete `vendor/gapps`.
+
 The vendor blobs in `proprietary_vendor_ayn_*` were extracted from the AYN Thor
 20260206 firmware and are proprietary to AYN and Qualcomm.

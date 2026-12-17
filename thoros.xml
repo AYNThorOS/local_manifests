@@ -7,6 +7,11 @@
   <remove-project name="LineageOS/android_frameworks_base" />
   <project path="frameworks/base" name="android_frameworks_base" remote="thoros" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
 
+  <!-- Audio graph library: volume calibration fix (only the sm8550 copy; the
+       other qcom-caf trees share the upstream repo name) -->
+  <remove-project path="hardware/qcom-caf/sm8550/audio/graphservices" />
+  <project path="hardware/qcom-caf/sm8550/audio/graphservices" name="android_vendor_qcom_opensource_audioreach-graphservices" remote="thoros" groups="qcom" />
+
   <project path="device/ayn/odin2thor" name="android_device_ayn_odin2thor" remote="thoros" />
   <project path="device/ayn/qcs8550-common" name="android_device_ayn_qcs8550-common" remote="thoros" />
   <project path="hardware/ayn" name="android_hardware_ayn" remote="thoros" />
